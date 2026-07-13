@@ -1,0 +1,151 @@
+
+:root {
+  --purple-dark: #3b0764;
+  --purple: #7e22ce;
+  --purple-light: #a855f7;
+  --pink: #ec4899;
+  --pink-light: #f9a8d4;
+  --white: #ffffff;
+  --text-dark: #2d1b3d;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #fdf2f8, #f3e8ff);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--purple);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--pink);
+  text-decoration: underline;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, var(--purple-dark), var(--purple), var(--pink));
+  padding: 18px 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  color: var(--white);
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: var(--white);
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.nav-links a.active {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+
+.page-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 25px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, var(--purple), var(--pink));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: var(--purple-dark);
+}
+
+.card {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(126, 34, 206, 0.15);
+  border-left: 5px solid var(--pink);
+}
+
+.card h2 {
+  color: var(--purple);
+  margin-bottom: 12px;
+}
+
+/* Quick links section on the home page */
+.links-section {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.15);
+}
+
+.links-section h2 {
+  color: var(--pink);
+  margin-bottom: 15px;
+}
+
+.links-section ul {
+  list-style: none;
+}
+
+.links-section li {
+  margin-bottom: 10px;
+  padding-left: 5px;
+}
+
+.links-section a {
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--purple-dark);
+  font-size: 0.9rem;
+}
